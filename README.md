@@ -55,8 +55,8 @@ An auto insurance portfolio is operating at an underwriting loss (**`103.50%` Co
 
 ### Recommended Action & Quantified Impact
 Rather than an across-the-board `+5.0%` rate hike that risks losing profitable `50 (Max Discount)` drivers (`80.30%` CR, `+$12.34M` profit):
-1. **Hard Underwriting Cutoff (`18-24` Young × `High 8-10` Power):** Non-renewing this `0.74%`-of-EP micro-segment (`3,194` policies) eliminates **`-$4.41M`** in losses and immediately swings the portfolio from **`103.50%` CR to `99.65%` CR (`+$400.4K` profit)**.
-2. **Targeted `+15.0%` Rate Hike on `100 (Base)` & `101-150 (Moderate Malus)` Tiers:** On `$5.64M` combined EP (assuming `15%` retention loss), generates `~$719.5K` in net rate lift and sheds `~$1.66M` in adverse loss exposure, improving the portfolio Combined Ratio to **`~97.8%` (`+$2.5M+` underwriting margin)**.
+1. **Hard Underwriting Cutoff (`18-24` Young × `High 8-10` Power):** Non-renewing this `0.74%`-of-EP micro-segment (`3,194` policies) eliminates **`-$4,406,684.10`** in underwriting loss and immediately swings the portfolio from **`103.50%` CR to `99.65%` CR (`+$400,399.58` underwriting profit)**.
+2. **Targeted `+15.0%` Rate Hike on `100 (Base)` & `101-150 (Moderate Malus)` Tiers:** On the remaining `$5,389,669.51` non-overlapping EP (assuming `15%` retention loss, i.e., `85%` retained at `1.15x` rate), net portfolio EP adjusts to `$113,474,418.40`, improving the Combined Ratio to **`98.16%`** and recovering **`+$6,091,634.19` in total underwriting margin** (`-$4,006,284.52` → **`+$2,085,349.67`**).
 
 ### Data Audit Notes
 * **`claim_nb` vs. Severity Discrepancy:** `SUM(claim_nb)` in `freMTPL2freq` is `36,102` vs. `26,444` matched rows in `freMTPL2sev` (a known OpenML dataset artifact). All Loss Ratio, Frequency, and Severity KPIs use matched `fact_claims` (`26,444` claims).
