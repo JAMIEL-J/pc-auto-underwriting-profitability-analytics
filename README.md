@@ -1,5 +1,7 @@
 # P&C Auto Insurance Underwriting Profitability & Claims Analytics
 
+> 📊 **[Explore the Live Interactive Tableau Dashboard](https://public.tableau.com/app/profile/jamiel.j/viz/auto_underwriting_analytics/OverallPortfolioDashboard)**
+
 An end-to-end **Property & Casualty (P&C) Auto Insurance** analytics project built with **Python, DuckDB, SQLite, SQL, and Tableau**. Starting from raw French motor third-party liability actuarial datasets (`freMTPL2freq` and `freMTPL2sev`), I engineered a deterministic financial layer, a fan-out-proof star schema with a zero-variance SQL reconciliation gate, and a 3-page Tableau executive dashboard to diagnose a **`103.50%` Combined Ratio (`-$4.01M` underwriting loss)** and quantify a surgical pricing & underwriting recovery plan.
 
 ---
