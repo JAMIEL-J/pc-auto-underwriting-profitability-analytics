@@ -32,6 +32,7 @@ An auto insurance portfolio is operating at an underwriting loss (**`103.50%` Co
 * **`05_views.sql`:** Pre-aggregated `fact_claims` to `policy_id` grain inside a CTE before joining `fact_policies`, computed the **99th-percentile claim cutoff (`$16,451.22`)**, and built ground-truth views for **All-In vs. Attritional Loss Ratio**, **Frequency**, **Severity**, and **Pure Premium**.
 
 ### Stage 7: 3-Page Tableau Dashboard (`bi/auto_underwriting_analytics.twbx`)
+* **Semantic Model:** Built with two fan-out-proof Data Sources — `vw_policy_claims_summary` (from `05_views.sql`, joined to `dim_driver`, `dim_vehicle`, `dim_region`, `dim_date`, and a `1=1` `waterfall_scaffold` for Pages 1 & 2) and `fact_claims` (claim-level Data Source for Page 3 tail-risk and cycle-time views).
 * **Page 1 (`01_Executive_PnL`):** Portfolio KPI strip, dynamic Combined Ratio Waterfall bridge (`Earned Premium → Paid → Reserves → Commission → OpEx → -$4.01M Margin`), and monthly cohort Loss Ratio trend vs. `100%` breakeven.
 * **Page 2 (`02_Risk_Pricing_Matrix`):** Claim Frequency vs. Severity bubble scatter, Region × Bonus-Malus Combined Ratio heatmap, and an interactive **What-If Rate Hike Simulator**.
 * **Page 3 (`03_Claims_Tail_Risk_Audit`):** Log-scale Claim Severity distribution with 95th/99th percentile markers, All-In vs. Attritional Loss Ratio toggle, and `>90-day` claims cycle-time leakage audit.
