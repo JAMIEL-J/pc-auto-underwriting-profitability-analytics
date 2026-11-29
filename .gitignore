@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & checkpoints
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Local databases (reproduced by pipeline; >50-100MB)
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.sqlite3
+
+# Raw, processed & BI export data files (reproduced by pipeline)
+data/raw/*.csv
+data/raw/*.parquet
+data/processed/*.csv
+data/processed/*.parquet
+data/bi_export/*.csv
+
+# Tableau temp/recovery files
+*.twbr
+
+# Logs
+logs/*.log
+
+# Local project guide & docs (keep local, exclude from GitHub)
+PROJECT_GUIDE.md
+docs/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
